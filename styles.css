@@ -97,3 +97,34 @@ button:hover {
 .salto:focus {
   left: 8px;
 }
+
+.grid_body{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-areas:
+    "header header"
+    "nav nav"
+    "main aside"
+    "footer footer";
+    gap: 16px;
+}
+
+.cabecera{
+    grid-area: header;
+}
+
+.menu{
+    grid-area: nav;
+}
+
+.contenido{
+    grid-area: main;
+}
+
+.lateral{
+    grid-area: aside;
+}
+
+.pie{
+    grid-area: footer;
+}
