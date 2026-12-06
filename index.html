@@ -5,134 +5,34 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description" content="Festival Alisio Sonoro: música, talleres y cultura en Agüimes, Gran Canaria, del 17 al 19 de julio de 2027.">
   <title>Festival Alisio Sonoro – Agüimes, Gran Canaria</title>
-  <style>
-    body {
-      background-color: #fff8e7;
-      color: #222222;
-      font-family: Arial, sans-serif;
-      font-size: 18px;
-      line-height: 1.5;
-      margin: 0 auto;
-      max-width: 900px;
-      padding: 0 16px;
-    }
-
-    h1, h2, h3, h4 {
-      color: #0b5563;
-    }
-
-    header, footer {
-      background-color: #0b5563;
-      color: #ffffff;
-      padding: 12px;
-      text-align: center;
-    }
-
-    header h1 {
-      color: #ffffff;
-    }
-
-    footer a {
-      color: #ffffff;
-    }
-
-    nav ul {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 16px;
-      list-style: none;
-      padding: 0;
-    }
-
-    nav a {
-      color: #0b5563;
-      font-weight: bold;
-    }
-
-    img {
-      max-width: 100%;
-      height: auto;
-    }
-
-    table {
-      border-collapse: collapse;
-      width: 100%;
-    }
-
-    th, td {
-      border: 1px solid #000000;
-      padding: 6px;
-    }
-
-    th {
-      background-color: #d9ecef;
-    }
-
-    caption {
-      background-color: #fff3cd;
-      font-weight: bold;
-      padding: 6px;
-    }
-
-    aside {
-      background-color: #ffe9b8;
-      border-left: 4px solid #e4572e;
-      padding: 8px 16px;
-    }
-
-    fieldset {
-      border: 1px solid #0b5563;
-      margin-bottom: 12px;
-    }
-
-    button {
-      background-color: #0b5563;
-      color: #ffffff;
-      border: none;
-      padding: 8px 16px;
-      cursor: pointer;
-    }
-
-    button:hover {
-      background-color: #e4572e;
-    }
-
-    .salto {
-      position: absolute;
-      left: -999px;
-    }
-
-    .salto:focus {
-      left: 8px;
-    }
-  </style>
+  <link rel="stylesheet" href="styles.css">
 </head>
 <body id="inicio">
   <a class="salto" href="#contenido">Saltar al contenido principal</a>
 
   <!-- ===== Cabecera ===== -->
-  <header>
+  <header class="cabecera">
     <h1>Festival Alisio Sonoro</h1>
     <p><strong>«Donde el viento canta»</strong></p>
     <p>Agüimes, Gran Canaria · del 17 al 19 de julio de 2027</p>
   </header>
 
   <!-- ===== Menú de navegación ===== -->
-  <nav aria-label="Menú principal">
-    <ul>
-      <li><a href="#presentacion">Presentación</a></li>
-      <li><a href="#artistas">Artistas y actividades</a></li>
-      <li><a href="#programa">Programa</a></li>
-      <li><a href="#informacion">Información útil</a></li>
-      <li><a href="#inscripcion">Inscripción</a></li>
-      <li><a href="#privacidad">Privacidad</a></li>
+  <nav class="menu" aria-label="Menú principal">
+    <ul class="menu-lista">
+      <li><a class="menu-enlace" href="#presentacion">Presentación</a></li>
+      <li><a class="menu-enlace" href="#artistas">Artistas y actividades</a></li>
+      <li><a class="menu-enlace" href="#programa">Programa</a></li>
+      <li><a class="menu-enlace" href="#informacion">Información útil</a></li>
+      <li><a class="menu-enlace" href="#inscripcion">Inscripción</a></li>
+      <li><a class="menu-enlace" href="#privacidad">Privacidad</a></li>
     </ul>
   </nav>
 
-  <main id="contenido">
+  <main class="contenido" id="contenido">
 
     <!-- ===== Presentación ===== -->
-    <section id="presentacion">
+    <section class="seccion" id="presentacion">
       <h2>Presentación del festival</h2>
       <p>
         El <strong>Festival Alisio Sonoro</strong> nace en la villa de Agüimes
@@ -146,7 +46,7 @@
         <li>Acercar la cultura canaria a vecinos y visitantes.</li>
         <li>Ofrecer un evento accesible, inclusivo y sostenible.</li>
       </ul>
-      <figure>
+      <figure class="figura">
         <img src="imagenes/escenario_principal.jpg" width="800" height="450"
              alt="Escenario principal del festival al atardecer con público en la plaza de Agüimes">
         <figcaption>Escenario principal en la plaza del pueblo.</figcaption>
@@ -154,46 +54,48 @@
     </section>
 
     <!-- ===== Artistas y actividades ===== -->
-    <section id="artistas">
+    <section class="seccion" id="artistas">
       <h2>Artistas y actividades</h2>
 
-      <article>
-        <h3>Timple y Marea</h3>
-        <figure>
-          <img src="imagenes/timple%20y%20marea.png" width="600" height="400"
-               alt="Cuarteto de música folk tocando timple y guitarra sobre el escenario">
-          <figcaption>Timple y Marea, folk canario contemporáneo.</figcaption>
-        </figure>
-        <p>Cuarteto que mezcla el sonido del timple con ritmos de folk y pop. Actuará el viernes por la noche.</p>
-        <h4>Estilo</h4>
-        <p>Folk canario con toques modernos.</p>
-      </article>
+      <div class="galeria">
+        <article class="tarjeta">
+          <h3>Timple y Marea</h3>
+          <figure class="figura">
+            <img class="tarjeta-img" src="imagenes/timple%20y%20marea.png" width="600" height="400"
+                 alt="Cuarteto de música folk tocando timple y guitarra sobre el escenario">
+            <figcaption>Timple y Marea, folk canario contemporáneo.</figcaption>
+          </figure>
+          <p>Cuarteto que mezcla el sonido del timple con ritmos de folk y pop. Actuará el viernes por la noche.</p>
+          <h4>Estilo</h4>
+          <p>Folk canario con toques modernos.</p>
+        </article>
 
-      <article>
-        <h3>Taller de percusión tradicional</h3>
-        <figure>
-          <img src="imagenes/taller%20de%20percusion.png" width="600" height="400"
-               alt="Niños y adultos aprendiendo a tocar tambores y chácaras en un taller">
-          <figcaption>Participantes en el taller de percusión.</figcaption>
-        </figure>
-        <p>Aprende a tocar tambores y chácaras con músicos locales. No hace falta experiencia previa.</p>
-      </article>
+        <article class="tarjeta">
+          <h3>Taller de percusión tradicional</h3>
+          <figure class="figura">
+            <img class="tarjeta-img" src="imagenes/taller%20de%20percusion.png" width="600" height="400"
+                 alt="Niños y adultos aprendiendo a tocar tambores y chácaras en un taller">
+            <figcaption>Participantes en el taller de percusión.</figcaption>
+          </figure>
+          <p>Aprende a tocar tambores y chácaras con músicos locales. No hace falta experiencia previa.</p>
+        </article>
 
-      <article>
-        <h3>Ruta de artesanía y gastronomía</h3>
-        <figure>
-          <img src="imagenes/artesania.png" width="600" height="400"
-               alt="Puestos de artesanía y productos locales en una calle empedrada de Agüimes">
-          <figcaption>Mercado artesano en el casco histórico.</figcaption>
-        </figure>
-        <p>Recorrido guiado por puestos de cerámica, cestería y queso, con degustaciones de productos de la isla.</p>
-      </article>
+        <article class="tarjeta">
+          <h3>Ruta de artesanía y gastronomía</h3>
+          <figure class="figura">
+            <img class="tarjeta-img" src="imagenes/artesania.png" width="600" height="400"
+                 alt="Puestos de artesanía y productos locales en una calle empedrada de Agüimes">
+            <figcaption>Mercado artesano en el casco histórico.</figcaption>
+          </figure>
+          <p>Recorrido guiado por puestos de cerámica, cestería y queso, con degustaciones de productos de la isla.</p>
+        </article>
+      </div>
     </section>
 
     <!-- ===== Programa ===== -->
-    <section id="programa">
+    <section class="seccion" id="programa">
       <h2>Programa del festival</h2>
-      <table>
+      <table class="tabla-programa">
         <caption>Programación del sábado 18 de julio</caption>
         <thead>
           <tr>
@@ -215,7 +117,7 @@
     </section>
 
     <!-- ===== Información útil ===== -->
-    <section id="informacion">
+    <section class="seccion" id="informacion">
       <h2>Información útil</h2>
 
       <h3>Recomendaciones para asistir</h3>
@@ -243,7 +145,7 @@
     </section>
 
     <!-- ===== Aside ===== -->
-    <aside>
+    <aside class="lateral">
       <h2>Información de interés</h2>
       <h3>Normas de participación</h3>
       <ul>
@@ -255,12 +157,12 @@
     </aside>
 
     <!-- ===== Formulario ===== -->
-    <section id="inscripcion">
+    <section class="seccion" id="inscripcion">
       <h2>Formulario de inscripción</h2>
       <p>Solicita tu participación en una actividad. Los campos marcados con * son obligatorios.</p>
 
-      <form action="https://webhook.site/a33877bb-7666-4cdd-a961-187f1a6c9486" method="POST">
-        <fieldset>
+      <form class="formulario" action="https://webhook.site/a33877bb-7666-4cdd-a961-187f1a6c9486" method="POST">
+        <fieldset class="grupo">
           <legend>Datos personales</legend>
 
           <label for="nombre">Nombre y apellidos *</label>
@@ -275,7 +177,7 @@
           <input type="tel" id="telefono" name="telefono" pattern="[0-9 +]{9,15}" autocomplete="tel">
         </fieldset>
 
-        <fieldset>
+        <fieldset class="grupo">
           <legend>Preferencias</legend>
 
           <label for="actividad">Actividad preferida</label>
@@ -288,7 +190,7 @@
           </select>
         </fieldset>
 
-        <fieldset>
+        <fieldset class="grupo">
           <legend>Horario preferido</legend>
           <input type="radio" id="manana" name="horario" value="manana" required>
           <label for="manana">Mañana</label><br>
@@ -298,7 +200,7 @@
           <label for="noche">Noche</label>
         </fieldset>
 
-        <fieldset>
+        <fieldset class="grupo">
           <legend>Servicios de interés</legend>
           <input type="checkbox" id="transporte" name="servicios" value="transporte">
           <label for="transporte">Transporte</label><br>
@@ -308,24 +210,24 @@
           <label for="infantil">Espacio infantil</label>
         </fieldset>
 
-        <fieldset>
+        <fieldset class="grupo">
           <legend>Comentarios</legend>
           <label for="comentarios">Escribe aquí tus comentarios</label><br>
           <textarea id="comentarios" name="comentarios" rows="4" cols="40" maxlength="500"></textarea>
         </fieldset>
 
-        <fieldset>
+        <fieldset class="grupo">
           <legend>Privacidad</legend>
           <input type="checkbox" id="acepto" name="acepto" value="si" required>
           <label for="acepto">He leído la <a href="#privacidad">política de privacidad</a> *</label>
         </fieldset>
 
-        <button type="submit">Enviar solicitud</button>
+        <button class="boton" type="submit">Enviar solicitud</button>
       </form>
     </section>
 
     <!-- ===== Privacidad ===== -->
-    <section id="privacidad">
+    <section class="seccion" id="privacidad">
       <h2>Política de privacidad</h2>
       <p>
         El formulario recoge tu nombre, correo electrónico, teléfono (opcional),
@@ -337,7 +239,7 @@
   </main>
 
   <!-- ===== Pie de página ===== -->
-  <footer>
+  <footer class="pie">
     <p>&copy; 2026 Festival Alisio Sonoro · Agüimes, Gran Canaria. Todos los derechos reservados.</p>
     <p>
       Síguenos:
