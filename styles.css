@@ -28,19 +28,6 @@ footer a {
   color: #ffffff;
 }
 
-nav ul {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 16px;
-  list-style: none;
-  padding: 0;
-}
-
-nav a {
-  color: #0b5563;
-  font-weight: bold;
-}
-
 img {
   max-width: 100%;
   height: auto;
@@ -151,4 +138,27 @@ button:hover {
       "aside"
       "footer";
   }
+}
+
+.menu ul { 
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+ }
+
+.menu a { 
+  padding: 8px 12px; 
+  text-decoration: none; 
+  color: #0b5563; 
+  font-weight: bold; 
+  border-radius: 4px; 
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+.menu a:hover { 
+  background-color: #e4572e;
+  color: #ffffff; 
 }
