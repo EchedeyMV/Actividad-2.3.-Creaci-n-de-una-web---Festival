@@ -19,20 +19,20 @@
 
   <!-- ===== Menú de navegación ===== -->
   <nav class="menu" aria-label="Menú principal">
-    <ul class="menu-lista">
-      <li><a class="menu-enlace" href="#presentacion">Presentación</a></li>
-      <li><a class="menu-enlace" href="#artistas">Artistas y actividades</a></li>
-      <li><a class="menu-enlace" href="#programa">Programa</a></li>
-      <li><a class="menu-enlace" href="#informacion">Información útil</a></li>
-      <li><a class="menu-enlace" href="#inscripcion">Inscripción</a></li>
-      <li><a class="menu-enlace" href="#privacidad">Privacidad</a></li>
+    <ul>
+      <li><a href="#presentacion">Presentación</a></li>
+      <li><a href="#artistas">Artistas y actividades</a></li>
+      <li><a href="#programa">Programa</a></li>
+      <li><a href="#informacion">Información útil</a></li>
+      <li><a href="#inscripcion">Inscripción</a></li>
+      <li><a href="#privacidad">Privacidad</a></li>
     </ul>
   </nav>
 
   <main class="contenido" id="contenido">
 
     <!-- ===== Presentación ===== -->
-    <section class="seccion" id="presentacion">
+    <section id="presentacion">
       <h2>Presentación del festival</h2>
       <p>
         El <strong>Festival Alisio Sonoro</strong> nace en la villa de Agüimes
@@ -46,7 +46,7 @@
         <li>Acercar la cultura canaria a vecinos y visitantes.</li>
         <li>Ofrecer un evento accesible, inclusivo y sostenible.</li>
       </ul>
-      <figure class="figura">
+      <figure>
         <img src="imagenes/escenario_principal.jpg" width="800" height="450"
              alt="Escenario principal del festival al atardecer con público en la plaza de Agüimes">
         <figcaption>Escenario principal en la plaza del pueblo.</figcaption>
@@ -54,14 +54,14 @@
     </section>
 
     <!-- ===== Artistas y actividades ===== -->
-    <section class="seccion" id="artistas">
+    <section id="artistas">
       <h2>Artistas y actividades</h2>
 
-      <div class="galeria">
-        <article class="tarjeta">
+      <div>
+        <article>
           <h3>Timple y Marea</h3>
-          <figure class="figura">
-            <img class="tarjeta-img" src="imagenes/timple%20y%20marea.png" width="600" height="400"
+          <figure>
+            <img src="imagenes/timple%20y%20marea.png" width="600" height="400"
                  alt="Cuarteto de música folk tocando timple y guitarra sobre el escenario">
             <figcaption>Timple y Marea, folk canario contemporáneo.</figcaption>
           </figure>
@@ -70,20 +70,20 @@
           <p>Folk canario con toques modernos.</p>
         </article>
 
-        <article class="tarjeta">
+        <article>
           <h3>Taller de percusión tradicional</h3>
-          <figure class="figura">
-            <img class="tarjeta-img" src="imagenes/taller%20de%20percusion.png" width="600" height="400"
+          <figure>
+            <img src="imagenes/taller%20de%20percusion.png" width="600" height="400"
                  alt="Niños y adultos aprendiendo a tocar tambores y chácaras en un taller">
             <figcaption>Participantes en el taller de percusión.</figcaption>
           </figure>
           <p>Aprende a tocar tambores y chácaras con músicos locales. No hace falta experiencia previa.</p>
         </article>
 
-        <article class="tarjeta">
+        <article>
           <h3>Ruta de artesanía y gastronomía</h3>
-          <figure class="figura">
-            <img class="tarjeta-img" src="imagenes/artesania.png" width="600" height="400"
+          <figure>
+            <img src="imagenes/artesania.png" width="600" height="400"
                  alt="Puestos de artesanía y productos locales en una calle empedrada de Agüimes">
             <figcaption>Mercado artesano en el casco histórico.</figcaption>
           </figure>
@@ -93,9 +93,9 @@
     </section>
 
     <!-- ===== Programa ===== -->
-    <section class="seccion" id="programa">
+    <section id="programa">
       <h2>Programa del festival</h2>
-      <table class="tabla-programa">
+      <table>
         <caption>Programación del sábado 18 de julio</caption>
         <thead>
           <tr>
@@ -117,7 +117,7 @@
     </section>
 
     <!-- ===== Información útil ===== -->
-    <section class="seccion" id="informacion">
+    <section id="informacion">
       <h2>Información útil</h2>
 
       <h3>Recomendaciones para asistir</h3>
@@ -144,25 +144,13 @@
       </p>
     </section>
 
-    <!-- ===== Aside ===== -->
-    <aside class="lateral">
-      <h2>Información de interés</h2>
-      <h3>Normas de participación</h3>
-      <ul>
-        <li>Respeta a artistas, público y personal de organización.</li>
-        <li>No se permite acceder con vidrio ni objetos peligrosos.</li>
-      </ul>
-      <h3>Transporte</h3>
-      <p>Hay guaguas desde Las Palmas de Gran Canaria y desde el aeropuerto. Se recomienda compartir coche.</p>
-    </aside>
-
     <!-- ===== Formulario ===== -->
-    <section class="seccion" id="inscripcion">
+    <section id="inscripcion">
       <h2>Formulario de inscripción</h2>
       <p>Solicita tu participación en una actividad. Los campos marcados con * son obligatorios.</p>
 
-      <form class="formulario" action="https://webhook.site/a33877bb-7666-4cdd-a961-187f1a6c9486" method="POST">
-        <fieldset class="grupo">
+      <form action="https://webhook.site/a33877bb-7666-4cdd-a961-187f1a6c9486" method="POST">
+        <fieldset>
           <legend>Datos personales</legend>
 
           <label for="nombre">Nombre y apellidos *</label>
@@ -177,7 +165,7 @@
           <input type="tel" id="telefono" name="telefono" pattern="[0-9 +]{9,15}" autocomplete="tel">
         </fieldset>
 
-        <fieldset class="grupo">
+        <fieldset>
           <legend>Preferencias</legend>
 
           <label for="actividad">Actividad preferida</label>
@@ -190,7 +178,7 @@
           </select>
         </fieldset>
 
-        <fieldset class="grupo">
+        <fieldset>
           <legend>Horario preferido</legend>
           <input type="radio" id="manana" name="horario" value="manana" required>
           <label for="manana">Mañana</label><br>
@@ -200,7 +188,7 @@
           <label for="noche">Noche</label>
         </fieldset>
 
-        <fieldset class="grupo">
+        <fieldset>
           <legend>Servicios de interés</legend>
           <input type="checkbox" id="transporte" name="servicios" value="transporte">
           <label for="transporte">Transporte</label><br>
@@ -210,24 +198,24 @@
           <label for="infantil">Espacio infantil</label>
         </fieldset>
 
-        <fieldset class="grupo">
+        <fieldset>
           <legend>Comentarios</legend>
           <label for="comentarios">Escribe aquí tus comentarios</label><br>
           <textarea id="comentarios" name="comentarios" rows="4" cols="40" maxlength="500"></textarea>
         </fieldset>
 
-        <fieldset class="grupo">
+        <fieldset>
           <legend>Privacidad</legend>
           <input type="checkbox" id="acepto" name="acepto" value="si" required>
           <label for="acepto">He leído la <a href="#privacidad">política de privacidad</a> *</label>
         </fieldset>
 
-        <button class="boton" type="submit">Enviar solicitud</button>
+        <button type="submit">Enviar solicitud</button>
       </form>
     </section>
 
     <!-- ===== Privacidad ===== -->
-    <section class="seccion" id="privacidad">
+    <section id="privacidad">
       <h2>Política de privacidad</h2>
       <p>
         El formulario recoge tu nombre, correo electrónico, teléfono (opcional),
@@ -237,6 +225,18 @@
       </p>
     </section>
   </main>
+
+  <!-- ===== Aside ===== -->
+  <aside class="lateral">
+    <h2>Información de interés</h2>
+    <h3>Normas de participación</h3>
+    <ul>
+      <li>Respeta a artistas, público y personal de organización.</li>
+      <li>No se permite acceder con vidrio ni objetos peligrosos.</li>
+    </ul>
+    <h3>Transporte</h3>
+    <p>Hay guaguas desde Las Palmas de Gran Canaria y desde el aeropuerto. Se recomienda compartir coche.</p>
+  </aside>
 
   <!-- ===== Pie de página ===== -->
   <footer class="pie">

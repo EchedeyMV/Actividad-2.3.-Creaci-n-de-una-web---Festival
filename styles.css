@@ -100,7 +100,7 @@ button:hover {
 
 .grid_body{
     display: grid;
-    grid-template-columns: 1fr 1fr;
+    grid-template-columns: 3fr 1fr;
     grid-template-areas:
     "header header"
     "nav nav"
@@ -111,20 +111,32 @@ button:hover {
 
 .cabecera{
     grid-area: header;
+    padding: 16px;
+    text-align: center;
+    border-radius: 10px;
 }
 
 .menu{
     grid-area: nav;
+    padding: 9px;
+    gap: 10px;
+    border-radius: 7px;
 }
 
 .contenido{
     grid-area: main;
+    padding: 5px;
 }
 
 .lateral{
     grid-area: aside;
+    padding: 15px;
+    border-radius: 8px;
 }
 
 .pie{
     grid-area: footer;
+    padding: 16px;
+    text-align: center;
+    border-radius: 10px;
 }
