@@ -34,20 +34,6 @@ img {
   height: auto;
 }
 
-table {
-  border-collapse: collapse;
-  width: 100%;
-}
-
-th, td {
-  border: 1px solid #000000;
-  padding: 6px;
-}
-
-th {
-  background-color: #d9ecef;
-}
-
 caption {
   background-color: #fff3cd;
   font-weight: bold;
@@ -58,23 +44,6 @@ aside {
   background-color: #ffe9b8;
   border-left: 4px solid #e4572e;
   padding: 8px 16px;
-}
-
-fieldset {
-  border: 1px solid #0b5563;
-  margin-bottom: 12px;
-}
-
-button {
-  background-color: #0b5563;
-  color: #ffffff;
-  border: none;
-  padding: 8px 16px;
-  cursor: pointer;
-}
-
-button:hover {
-  background-color: #e4572e;
 }
 
 .salto {
@@ -209,9 +178,58 @@ tbody tr:hover {
   background-color: #ffe9b8;
 }
 
-
 /* ===== Formulario ===== */
+fieldset {
+  border: 1px solid #0b5563;
+  border-radius: 4px;
+  padding: 16px;
+  margin-bottom: 12px;
+}
 
+legend {
+  color: #0b5563;
+  font-weight: bold;
+  padding: 0 8px;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="tel"],
+select,
+textarea {
+  width: 100%;
+  padding: 8px;
+  margin-bottom: 10px;
+  border: 1px solid #0b5563;
+  border-radius: 4px;
+  font-size: 16px;
+  font-family: inherit;
+  box-sizing: border-box;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+  outline: 2px solid #e4572e;
+}
+
+label {
+  font-weight: bold;
+}
+
+button {
+  background-color: #0b5563;
+  color: #ffffff;
+  border: none;
+  border-radius: 4px;
+  padding: 8px 16px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+button:hover {
+  background-color: #e4572e;
+}
 
 /* ===== Pantallas pequeñas (@media) ===== */
 @media (max-width: 700px) {
