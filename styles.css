@@ -89,6 +89,7 @@ aside {
     grid-area: aside;
     padding: 15px;
     border-radius: 8px;
+    align-self: start;
 }
 
 .pie{
