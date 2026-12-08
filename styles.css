@@ -181,6 +181,33 @@ button:hover {
 }
 
 /* ===== Tabla ===== */
+table {
+  border-collapse: collapse;
+  width: 100%;
+}
+
+th, td {
+  border: 1px solid #000000;
+  padding: 6px;
+  text-align: left;
+}
+
+th {
+  background-color: #0b5563;
+  color: #ffffff;
+}
+
+tbody tr {
+  transition: background-color 0.2s ease;
+}
+
+tbody tr:nth-child(even) {
+  background-color: #d9ecef;
+}
+
+tbody tr:hover {
+  background-color: #ffe9b8;
+}
 
 
 /* ===== Formulario ===== */
